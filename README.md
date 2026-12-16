@@ -136,6 +136,7 @@ awesome-devsecops-v2/
 - CodeQL
 - Bandit
 - Brakeman
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for AI coding agents and CI (secrets, risky commands, lint/typecheck/tests, MCP)
 
 ### Dynamic Application Security Testing (DAST)
 - OWASP ZAP
