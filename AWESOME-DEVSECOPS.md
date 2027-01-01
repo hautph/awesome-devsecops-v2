@@ -17,6 +17,7 @@ A curated list of awesome DevSecOps tools to help you integrate security into yo
 - [Snyk](https://snyk.io) - Developer-first platform to find and fix vulnerabilities in dependencies.
 - [OWASP Dependency-Check](https://owasp.org) - Identifies project dependencies and checks if there are any known, publicly disclosed vulnerabilities.
 - [Trivy](https://aquasecurity.github.io) - A comprehensive security scanner for containers and other artifacts.
+- [Molosk](https://molosk.com) - Dependency reputation score (0-100), 3D dependency map, local scanner (84 rules, code stays local), GitHub PR check, and MCP integration. Proprietary/freemium with a free account..
 
 ## SAST (Static Application Security Testing)
 *Scan your source code for security flaws without executing it.*
